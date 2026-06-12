@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para a Batatinha 🥔❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-heart"></div>
+
+<audio id="bgMusic" loop>
+  <source src="./assets/JVKE.mp3" type="audio/mpeg">
+</audio>
+
+
+  <section class="hero" id="inicio">
+    <div class="floating-decor decor-1">🌷</div>
+    <div class="floating-decor decor-2">✨</div>
+    <div class="floating-decor decor-3">🥔</div>
+    <div class="floating-decor decor-4">❤️</div>
+
+    <div class="hero-card">
+      <p class="small-title">um cantinho feito com carinho para</p>
+
+      <h1>minha Batatinha</h1>
+      <p class="subtitle">porque até uma batatinha ruiva merece um jardim inteiro só dela.</p>
+      <button class="main-btn" onclick="goToSection('historia')">entrar no jardim 🌸</button>
+    </div>
+  </section>
+
+  <nav class="nav">
+    <button onclick="goToSection('historia')">História</button>
+    <button onclick="goToSection('motivos')">Motivos</button>
+    <button onclick="goToSection('galeria')">Fotos</button>
+    <button onclick="goToSection('cartinha')">Cartinha</button>
+  </nav>
+
+  <section class="story-section" id="historia">
+    <div class="section-title">
+      <span>📖</span>
+      <h2>A história da Batatinha</h2>
+      <p>um livrinho virtual, um pouco infantil kkk mas  vc me conhece</p>
+    </div>
+
+    <div class="book">
+      <div class="page page-left">
+        <div class="potato-character">
+          <div class="potato-face">
+            <div class="hair"></div>
+            <div class="eye left"></div>
+            <div class="eye right"></div>
+            <div class="smile"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page page-right">
+        
+        <h3>Capítulo 1: ela apareceu</h3>
+        <p>
+          Era uma vez uma ruivinha chamada Tabata, também conhecida como Batatinha.
+          Ela chegou de um jeito simples, viu meu perfil no tinder, resolveu dar um like e tudo começou com um match e uma seguida no instagram 
+        </p>
+        <p>
+          E aí um certo alguém, meio bobo, meio emocionado, decidiu dar um like também e vendo que ela o havia seguido, ficou horas imaginando como puxar assunto, e decidiu ser descontraido e responder um story da gincana da faculdade.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="magic-section">
+    <div class="glass-card">
+      <h2>Se eu pudesse te dar um presente...</h2>
+    
+      <p>
+        Fiquei pensando em como te daria um presente, ja que moramos longe, e n iamos nos ver nesse feriado...
+        E o que melhor do que exercer o curso que to fazendo e programar um site pra vc? 
+        Estou começando a programação agr, acabei de dizer que daria um jeito, e aqui estou eu tentando dar um jeito kkk
+        Comecei esse site exatemnte as 14:03.
+      </p>
+    </div>
+  </section>
+
+  <section class="reasons" id="motivos">
+    <div class="section-title">
+      <span>💌</span>
+      <h2>Coisinhas que eu gosto em você</h2>
+    </div>
+
+    <div class="reason-grid">
+      <!-- EDITAR TEXTO: troque os motivos -->
+      <div class="reason-card">🌹<h3>Seu jeitinho</h3><p>Gosto como vc é direta ao ponto, n tem medo de falar as coisas admiro muito isso em vc</p></div>
+      <div class="reason-card">🧡<h3>Seu cabelo ruivo</h3><p>Sim, isso precisava estar aqui, dps do dia que vc pintou o cabelo, eu reparei mt mais nele, e acho ele pfto do jeitinho que é</p></div>
+      <div class="reason-card">😂<h3>Nossas conversas</h3><p>Mesmo quando é bobeira, acaba sendo bom, as vezes ficamos sem assunto, e fica cada um tentando puxar assunto do seu jeito kkk no final acabamos caindo pro basico "o que vc ta fazendo? kkkk"</p></div>
+      <div class="reason-card">✨<h3>Sua vibe fofa</h3><p>Você combina com florzinha, céu bonito, animes, brino, felipe neto, simplesmente acho tudo em vc perfeito, e nossa vibe combina!!</p></div>
+      <div class="reason-card">🥔<h3>O apelido</h3><p>Batatinha é o consenso que a gente chegou kakaka, usei toda minha criatividade pra pensar em um apelido kkk</p></div>
+      <div class="reason-card">🌙<h3>O futuro</h3><p>Não sei tudo que vem pela frente, mas gosto da ideia de descobrir junto com vc...</p></div>
+    </div>
+  </section>
+  <section class="timeline">
+    <div class="section-title">
+      <span>🌙</span>
+      <h2>Pequena linha do tempo</h2>
+    </div>
+
+    <div class="timeline-box">
+      <div class="timeline-item"><span>1</span><p>O dia que a gente começou a conversar. 14/05/2026</p></div>
+      <div class="timeline-item"><span>3</span><p>O dia que vc desabafou cmg pela primeira vez. 15/05/2026</p></div>
+      <div class="timeline-item"><span>2</span><p>O dia que o apelido Batatinha nasceu. 24/05/2026</p></div>
+      <div class="timeline-item"><span>4</span><p>Hoje: o dia que eu fiz um site só pra você. 12/06/2026</p></div>
+    </div>
+  </section>
+
+  <section class="compliment-machine">
+    <div class="glass-card">
+      <h2>Máquina de elogios da Batatinha 🥔</h2>
+      <p>Clica no botão e recebe uma verdade absoluta.</p>
+      <button class="main-btn" onclick="newCompliment()">me elogia aí ✨</button>
+      <h3 id="compliment">Você é mais linda do que a mérida, devia ser vc naquele filme, vc tem mt mais personalidade!!</h3>
+    </div>
+  </section>
+
+  <section class="letter-section" id="cartinha">
+    <div class="envelope" onclick="openLetter()">
+      <div class="flap"></div>
+      <div class="heart-seal">❤️</div>
+      <p>clique para abrir</p>
+    </div>
+
+    <div class="letter hidden" id="letter">
+      <h2>Para você, Tabata</h2>
+      <p>
+        Eu sei que isso aqui é meio diferente, talvez até meio bobo,
+        mas foi o jeito mais bonitinho que eu encontrei de dizer que eu gosto de ter você por perto.
+      </p>
+      <p>
+        Gosto muito de vc e fiquei mal por ainda n ter bolado nada pra hj, pq vc merece, eu só queria que
+        mesmo que por alguns minutinhos, você se sentisse especial
+      </p>
+      <p>
+        Então fica aqui esse jardim virtual, essa batatinha ruiva e essa cartinha simples,
+        mas feita com carinho de verdade.
+      </p>
+      <h3>Feliz Dia dos Namorados, Batatinha. 🥔❤️</h3>
+      <!-- EDITAR TEXTO: seu nome -->
+      <span class="signature">— de alguém que gosta muito de vc!</span>
+    </div>
+  </section>
+
+  <footer>
+    <p>feito com carinho, um pouquinho de vergonha, desculpa se tiver algo errado...</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
